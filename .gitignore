@@ -1,3 +1,36 @@
+# Local input data
+data/
+data*/
+
+# Generated motion videos
+motion_*.mp4
+outputs/
+results/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
 .DS_Store
-data
-data*
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
